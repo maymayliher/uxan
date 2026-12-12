@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f2ec" />
+    <meta
+      name="description"
+      content="一指獨秀美甲工作室作品、服務價目與風格配對。"
+    />
+    <title>一指獨秀 — 指尖設計工作室</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+    <div class="reading-track" aria-hidden="true">
+      <div class="reading-progress" id="reading-progress"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="一指獨秀首頁">
+          <span class="brand-mark" aria-hidden="true">一</span>
+          <span
+            ><span class="brand-name">一指獨秀</span
+            ><span class="brand-subtitle">NAIL ART STUDIO</span></span
+          >
+        </a>
+        <nav class="main-nav" aria-label="主要導覽">
+          <a href="#works">作品</a>
+          <a href="#match">風格配對</a>
+          <a href="#services">服務價目</a>
+          <a href="#process">預約流程</a>
+          <a href="#care">居家保養</a>
+          <a href="#about">關於</a>
+        </nav>
+        <a class="header-cta" href="#booking"
+          >整理預約需求 <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Nail art, made personal</p>
+          <h1 id="hero-title">把喜歡的，<span>留在指尖。</span></h1>
+          <p class="hero-intro">
+            從一點靈感開始，為每雙手找到剛剛好的顏色與細節。細緻手繪、日常質感，都是你的獨一份。
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#works"
+              >看看作品 <span aria-hidden="true">↓</span></a
+            >
+            <a class="button secondary" href="#match">開始風格配對</a>
+          </div>
+          <p class="hero-note">作品與價目依工作室提供資料呈現</p>
+        </div>
+        <div class="hero-art" aria-label="美甲作品照片">
+          <div class="hero-main-photo">
+            <img
+              src="品牌首頁圖片1.jpg"
+              alt="黑白金箔大理石紋美甲設計"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-small-photo">
+            <img
+              src="作品展示圖片1.jpg"
+              alt="手繪彩色美甲作品"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-stamp" aria-hidden="true">MADE<br />FOR YOU</div>
+          <span class="hero-caption" aria-hidden="true"
+            >DETAILS MAKE THE DIFFERENCE</span
+          >
+        </div>
+      </section>
+
+      <section
+        class="section portfolio"
+        id="works"
+        aria-labelledby="works-title"
+      >
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">Selected works</p>
+              <h2 id="works-title">
+                指尖作品集<span>從細節，看見你的風格</span>
+              </h2>
+            </div>
+            <p>每一款都是手作完成。選擇分類探索，點選作品即可放大細看。</p>
+          </div>
+          <ul class="filter-list" aria-label="作品分類">
+            <li>
+              <button
+                class="filter-button"
+                type="button"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                全部作品
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-button"
+                type="button"
+                data-filter="art"
+                aria-pressed="false"
+              >
+                手繪設計
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-button"
+                type="button"
+                data-filter="flower"
+                aria-pressed="false"
+              >
+                花卉與自然
+              </button>
+            </li>
+            <li>
+              <button
+                class="filter-button"
+                type="button"
+                data-filter="sample"
+                aria-pressed="false"
+              >
+                甲片作品
+              </button>
+            </li>
+          </ul>
+          <div class="gallery-grid" id="gallery-grid" aria-live="polite">
+            <figure
+              class="artwork"
+              data-category="art sample"
+              data-title="大理石金箔"
+              data-description="黑白大理石紋與金箔細節，俐落而有份量。指定款式需提前三天提供參考圖片，實際價格依設計複雜度議價。"
+              data-image="品牌首頁圖片1.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看大理石金箔作品詳情"
+              >
+                <img
+                  src="品牌首頁圖片1.jpg"
+                  alt="黑白大理石紋與金箔甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>大理石金箔</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="art sample"
+              data-title="繽紛手繪日記"
+              data-description="拼色、格紋與趣味插畫，讓每一指都保留一點自己的故事。細節款式可先傳圖討論。"
+              data-image="作品展示圖片1.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看繽紛手繪日記作品詳情"
+              >
+                <img
+                  src="作品展示圖片1.jpg"
+                  alt="拼色、格紋與插畫風格美甲"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>繽紛手繪日記</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="flower sample"
+              data-title="春日花草"
+              data-description="以柔和底色襯托手繪花朵與枝葉，適合喜歡自然、清新感的你。"
+              data-image="美甲風格配對圖片1.jpg"
+              data-price="當月設計 $1,500 起"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看春日花草作品詳情"
+              >
+                <img
+                  src="美甲風格配對圖片1.jpg"
+                  alt="粉藍綠色系手繪花朵甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>春日花草</span><span>花卉與自然</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="art sample"
+              data-title="莓果格紋"
+              data-description="亮色格紋與俐落線條，讓經典元素帶一點俏皮。可依喜好調整底色。"
+              data-image="美甲風格配對圖片2.jpg"
+              data-price="當月設計 $1,500 起"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看莓果格紋作品詳情"
+              >
+                <img
+                  src="美甲風格配對圖片2.jpg"
+                  alt="桃紅與湖水綠格紋美甲甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>莓果格紋</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="flower"
+              data-title="節日微光"
+              data-description="透亮粉色底搭配小巧雪花、珍珠與緞帶線條。溫柔節慶感，也適合日常配戴。"
+              data-image="精選美甲作品圖片1.jpg"
+              data-price="跳色 $800 起"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看節日微光作品詳情"
+              >
+                <img
+                  src="精選美甲作品圖片1.jpg"
+                  alt="淡粉色雪花珍珠美甲實拍"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>節日微光</span><span>日常款式</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="art"
+              data-title="貓咪小日常"
+              data-description="以裸粉色作為畫布，點綴小小貓咪與爪印，藏著剛剛好的可愛。"
+              data-image="作品細節圖片1.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看貓咪小日常作品詳情"
+              >
+                <img
+                  src="作品細節圖片1.jpg"
+                  alt="手繪貓咪與爪印美甲實拍"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>貓咪小日常</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="flower"
+              data-title="藍白小花"
+              data-description="清透裸粉與藍白點綴，搭配簡單小花線條，適合想要低調亮點的日常風格。"
+              data-image="作品細節圖片2.jpg"
+              data-price="單色 $700 起"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看藍白小花作品詳情"
+              >
+                <img
+                  src="作品細節圖片2.jpg"
+                  alt="粉色底搭配藍白花朵美甲"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>藍白小花</span><span>花卉與自然</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="sample art"
+              data-title="色彩練習曲"
+              data-description="從亮色暈染到金屬細節，透過不同材質搭配出有層次的甲片作品。"
+              data-image="美甲設計體驗圖片1.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看色彩練習曲作品詳情"
+              >
+                <img
+                  src="美甲設計體驗圖片1.jpg"
+                  alt="多色暈染與金屬細節甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>色彩練習曲</span><span>甲片作品</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="sample"
+              data-title="湖水藍拼色"
+              data-description="飽和桃紅、湖水藍與幾何圖樣的鮮明碰撞，為指尖留下大膽色彩。"
+              data-image="美甲設計體驗圖片2.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看湖水藍拼色作品詳情"
+              >
+                <img
+                  src="美甲設計體驗圖片2.jpg"
+                  alt="桃紅與湖水藍造型甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>湖水藍拼色</span><span>甲片作品</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="art"
+              data-title="日常小插畫"
+              data-description="手繪小圖案搭配柔和透色，將個人喜好收進細節裡。"
+              data-image="美甲風格配對圖片2.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看日常小插畫作品詳情"
+              >
+                <img
+                  src="美甲風格配對圖片2.jpg"
+                  alt="手繪圖樣美甲作品細節"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>日常小插畫</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="sample art"
+              data-title="藍調拼貼"
+              data-description="深藍、白色與幾何小圖案組合，讓每一片甲片各自精彩又彼此呼應。"
+              data-image="精選美甲左品圖片2.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看藍調拼貼作品詳情"
+              >
+                <img
+                  src="精選美甲左品圖片2.jpg"
+                  alt="深藍白色拼貼手繪甲片"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>藍調拼貼</span><span>甲片作品</span>
+              </figcaption>
+            </figure>
+            <figure
+              class="artwork"
+              data-category="art sample"
+              data-title="大理石細節"
+              data-description="黑白大理石紋理搭配金色裝飾，從不同角度看見手繪細節。"
+              data-image="精選美甲左品圖片3.jpg"
+              data-price="指定款式・議價"
+              data-reveal
+            >
+              <button
+                class="artwork-button"
+                type="button"
+                aria-label="查看大理石細節作品詳情"
+              >
+                <img
+                  src="精選美甲左品圖片3.jpg"
+                  alt="黑白大理石紋美甲作品細節"
+                  loading="lazy"
+                /><span class="artwork-open-label">查看作品 ↗</span>
+              </button>
+              <figcaption>
+                <span>大理石細節</span><span>手繪設計</span>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="status-message" id="gallery-count" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section
+        class="section match-section"
+        id="match"
+        aria-labelledby="match-title"
+      >
+        <div class="section-inner match-layout">
+          <div class="match-copy" data-reveal>
+            <p class="eyebrow">Find your mood</p>
+            <div class="section-heading">
+              <h2 id="match-title">
+                今天的你，想要哪一種指尖？<span>選一個場合，再挑一種感覺</span>
+              </h2>
+            </div>
+            <p>
+              兩個選擇就能找到風格起點。配對結果是靈感建議，實際設計可再依你的喜好討論。
+            </p>
+            <div class="match-image">
+              <img
+                src="美甲風格配對圖片1.jpg"
+                alt="花卉系列甲片作品"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <form class="match-form" id="match-form" data-reveal>
+            <fieldset>
+              <legend>1. 這次美甲的場合？</legend>
+              <div class="option-grid">
+                <div class="choice-option">
+                  <input
+                    id="occasion-daily"
+                    name="occasion"
+                    type="radio"
+                    value="daily"
+                  /><label for="occasion-daily">日常通勤</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="occasion-date"
+                    name="occasion"
+                    type="radio"
+                    value="date"
+                  /><label for="occasion-date">約會聚會</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="occasion-event"
+                    name="occasion"
+                    type="radio"
+                    value="event"
+                  /><label for="occasion-event">節日活動</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="occasion-free"
+                    name="occasion"
+                    type="radio"
+                    value="free"
+                  /><label for="occasion-free">想做就做</label>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>2. 最近喜歡的感覺？</legend>
+              <div class="option-grid">
+                <div class="choice-option">
+                  <input
+                    id="mood-soft"
+                    name="mood"
+                    type="radio"
+                    value="soft"
+                  /><label for="mood-soft">清透溫柔</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="mood-flower"
+                    name="mood"
+                    type="radio"
+                    value="flower"
+                  /><label for="mood-flower">花草自然</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="mood-color"
+                    name="mood"
+                    type="radio"
+                    value="color"
+                  /><label for="mood-color">繽紛有趣</label>
+                </div>
+                <div class="choice-option">
+                  <input
+                    id="mood-art"
+                    name="mood"
+                    type="radio"
+                    value="art"
+                  /><label for="mood-art">個性手繪</label>
+                </div>
+              </div>
+            </fieldset>
+            <button class="button" type="submit">
+              看看我的風格 <span aria-hidden="true">↗</span>
+            </button>
+            <p
+              class="status-message"
+              id="match-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <div
+              class="match-result"
+              id="match-result"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+      </section>
+
+      <section
+        class="section services"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">Menu & budget</p>
+              <h2 id="services-title">
+                服務與價目<span>透明參考，細節可討論</span>
+              </h2>
+            </div>
+            <p>
+              以下價格依工作室提供的價目圖片整理；款式複雜度與實際狀況可能影響最終報價。
+            </p>
+          </div>
+          <div class="services-layout">
+            <div data-reveal>
+              <dl class="price-list">
+                <div class="price-row">
+                  <dt>手部基礎保養</dt>
+                  <dd>NT$ 500</dd>
+                </div>
+                <div class="price-row">
+                  <dt>單色</dt>
+                  <dd>NT$ 700</dd>
+                </div>
+                <div class="price-row">
+                  <dt>跳色</dt>
+                  <dd>NT$ 800</dd>
+                </div>
+                <div class="price-row">
+                  <dt>貓眼</dt>
+                  <dd>NT$ 900</dd>
+                </div>
+                <div class="price-row">
+                  <dt>法式</dt>
+                  <dd>NT$ 1,000</dd>
+                </div>
+                <div class="price-row">
+                  <dt>漸層</dt>
+                  <dd>NT$ 1,200</dd>
+                </div>
+                <div class="price-row">
+                  <dt>當月設計</dt>
+                  <dd>NT$ 1,500</dd>
+                </div>
+                <div class="price-row">
+                  <dt>指定款式（需前三天傳圖）</dt>
+                  <dd>議價</dd>
+                </div>
+              </dl>
+              <p class="price-note">目前僅提供手部服務，暫不提供足部服務。</p>
+              <p class="price-subheading">加價購・原圖標示</p>
+              <dl class="price-list">
+                <div class="price-row">
+                  <dt>加厚</dt>
+                  <dd>500 / 30</dd>
+                </div>
+                <div class="price-row">
+                  <dt>卸甲</dt>
+                  <dd>700 / 50</dd>
+                </div>
+                <div class="price-row">
+                  <dt>延長</dt>
+                  <dd>800 / 100</dd>
+                </div>
+              </dl>
+              <p class="price-note">
+                加價購沿用原價目圖片的「金額 /
+                金額」標示，因單位未註明，請預約前向工作室確認；不納入下方預算配對。
+              </p>
+            </div>
+
+            <form class="budget-panel" id="budget-form" data-reveal novalidate>
+              <p class="eyebrow">Budget match</p>
+              <h3>找到預算內的選擇</h3>
+              <p>
+                輸入預算，看看目前可參考的服務。配對只計算基本價目，不含未確認單位的加價購。
+              </p>
+              <div class="field">
+                <label for="budget-input">預算金額（新台幣）</label>
+                <input
+                  id="budget-input"
+                  name="budget"
+                  type="number"
+                  inputmode="numeric"
+                  min="500"
+                  max="5000"
+                  step="100"
+                  placeholder="例如 1,000"
+                  aria-describedby="budget-hint budget-status"
+                />
+                <p class="field-hint" id="budget-hint">
+                  請輸入 NT$500–5,000 的整數。
+                </p>
+              </div>
+              <button class="button" type="submit">配對服務</button>
+              <button
+                class="button secondary small"
+                id="budget-reset"
+                type="button"
+              >
+                清除結果
+              </button>
+              <p
+                class="status-message"
+                id="budget-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+              <div
+                class="budget-result"
+                id="budget-result"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section process-section"
+        id="process"
+        aria-labelledby="process-title"
+      >
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">Before your visit</p>
+              <h2 id="process-title">
+                預約流程<span>讓靈感一步一步成形</span>
+              </h2>
+            </div>
+            <p>
+              先從喜歡的作品與服務開始，再和工作室確認設計細節、報價與可預約日期。
+            </p>
+          </div>
+          <ol class="process-steps">
+            <li class="process-step" data-reveal>
+              <span class="process-number" aria-hidden="true">01</span>
+              <h3>挑選靈感</h3>
+              <p>瀏覽作品集或完成風格配對，整理喜歡的顏色與款式方向。</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="process-number" aria-hidden="true">02</span>
+              <h3>準備參考圖</h3>
+              <p>指定款式請至少提前三天提供參考圖片，方便討論設計細節。</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="process-number" aria-hidden="true">03</span>
+              <h3>確認服務與報價</h3>
+              <p>
+                基本服務可參考價目表；指定款式依設計內容議價，加購項目請先確認單位。
+              </p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="process-number" aria-hidden="true">04</span>
+              <h3>聯絡工作室確認</h3>
+              <p>
+                整理預約需求後，請透過你平常使用的聯絡方式確認時段；網頁不會直接送出預約。
+              </p>
+            </li>
+          </ol>
+          <p class="process-note">
+            工作室尚未提供聯絡方式與取消規則，實際預約方式及時段請直接向工作室確認。
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section booking"
+        id="booking"
+        aria-labelledby="booking-title"
+      >
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">A little note</p>
+              <h2 id="booking-title">
+                把想法，整理成預約需求<span>先寫下來，再與工作室確認時間</span>
+              </h2>
+            </div>
+            <p>填好後產生預約摘要，可複製並自行傳送給工作室。</p>
+          </div>
+          <div class="booking-layout">
+            <div class="booking-aside" data-reveal>
+              <strong>讓靈感有個開始。</strong>
+              這是本機預約需求草稿，不會直接送出或保留個人資料。工作室尚未提供聯絡方式，請將下方摘要貼到你平常使用的聯絡管道。
+            </div>
+            <form class="booking-form" id="booking-form" data-reveal novalidate>
+              <div class="field">
+                <label for="booking-name"
+                  >稱呼 <span aria-hidden="true">*</span></label
+                >
+                <input
+                  id="booking-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  maxlength="40"
+                  required
+                  aria-describedby="booking-status"
+                />
+              </div>
+              <div class="field">
+                <label for="booking-service"
+                  >想預約的服務 <span aria-hidden="true">*</span></label
+                >
+                <select
+                  id="booking-service"
+                  name="service"
+                  required
+                  aria-describedby="booking-status"
+                >
+                  <option value="">請選擇服務</option>
+                  <option value="手部基礎保養｜NT$500">
+                    手部基礎保養｜NT$500
+                  </option>
+                  <option value="單色｜NT$700">單色｜NT$700</option>
+                  <option value="跳色｜NT$800">跳色｜NT$800</option>
+                  <option value="貓眼｜NT$900">貓眼｜NT$900</option>
+                  <option value="法式｜NT$1,000">法式｜NT$1,000</option>
+                  <option value="漸層｜NT$1,200">漸層｜NT$1,200</option>
+                  <option value="當月設計｜NT$1,500">當月設計｜NT$1,500</option>
+                  <option value="指定款式｜需議價">指定款式｜需議價</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="booking-date">方便日期</label>
+                <input id="booking-date" name="date" type="date" />
+                <p class="field-hint">
+                  日期僅作需求備註，請再與工作室確認檔期。
+                </p>
+              </div>
+              <div class="field">
+                <label for="booking-note">款式想法或備註</label>
+                <textarea
+                  id="booking-note"
+                  name="note"
+                  maxlength="300"
+                  placeholder="例如：想參考作品集中的花卉款式"
+                ></textarea>
+              </div>
+              <div class="booking-actions">
+                <button class="button" type="submit">產生預約摘要</button>
+                <button
+                  class="button secondary"
+                  id="booking-reset"
+                  type="reset"
+                >
+                  重設表單
+                </button>
+              </div>
+              <div class="booking-result">
+                <label class="field-label" for="booking-output">預約摘要</label>
+                <output id="booking-output" aria-live="polite"
+                  >完成表單後，摘要會顯示在這裡。</output
+                >
+                <div class="booking-actions">
+                  <button
+                    class="button small"
+                    id="copy-booking"
+                    type="button"
+                    disabled
+                  >
+                    複製摘要
+                  </button>
+                </div>
+                <p
+                  class="status-message"
+                  id="booking-status"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section care-section"
+        id="care"
+        aria-labelledby="care-title"
+      >
+        <div class="section-inner care-layout">
+          <div class="care-photo" data-reveal>
+            <img
+              src="作品細節圖片2.jpg"
+              alt="以細緻花朵圖樣點綴的美甲作品"
+              loading="lazy"
+            />
+          </div>
+          <div data-reveal>
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Everyday care</p>
+                <h2 id="care-title">
+                  把喜歡的光澤，留久一點<span>日常美甲保養</span>
+                </h2>
+              </div>
+              <p>
+                以下為一般日常照護建議；實際保養方式請依工作室使用的材料與說明調整。
+              </p>
+            </div>
+            <ul class="care-list">
+              <li class="care-item">
+                <h3>避免把指甲當工具</h3>
+                <p>開罐、撬物時改用合適工具，減少甲面受力與碰撞。</p>
+              </li>
+              <li class="care-item">
+                <h3>清潔時戴上手套</h3>
+                <p>接觸清潔劑或長時間碰水時做好防護，並在工作後擦乾雙手。</p>
+              </li>
+              <li class="care-item">
+                <h3>維持手部滋潤</h3>
+                <p>洗手後使用護手霜；可依個人習慣為指緣補充保濕。</p>
+              </li>
+              <li class="care-item">
+                <h3>翹起時不要撕扯</h3>
+                <p>
+                  若甲面翹起、破損或感到不適，先避免自行剝除並聯絡工作室詢問。
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-inner about-layout">
+          <div class="about-image" data-reveal>
+            <img
+              src="關於我們圖片1.jpg"
+              alt="一指獨秀作品細節與工作室字樣"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow">About the studio</p>
+            <h2 id="about-title">一指獨秀，<br />在細節裡遇見自己。</h2>
+            <p>
+              一雙手，十個留白。以美甲創作記下喜歡的顏色、當下的心情，還有那些只屬於自己的小小偏愛。
+            </p>
+            <p>
+              從基本保養到手繪設計，期待和你一起，把靈感變成日常裡看得見的光。
+            </p>
+            <span class="about-signature">Your hands, your story.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© <span id="current-year"></span> 一指獨秀・指尖設計工作室</p>
+        <p>作品名稱、作品說明與品牌介紹為示意文案，請依實際內容替換。</p>
+        <a class="footer-link" href="#top">回到頁首 ↑</a>
+      </div>
+    </footer>
+
+    <div class="modal" id="artwork-modal" hidden>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-description"
+      >
+        <button class="modal-close" type="button" aria-label="關閉作品詳情">
+          ×
+        </button>
+        <div class="modal-image-wrap">
+          <img
+            id="modal-image"
+            src="品牌首頁圖片1.jpg"
+            alt="黑白金箔美甲作品"
+          />
+        </div>
+        <div class="modal-copy">
+          <p class="eyebrow">Artwork detail</p>
+          <h2 id="modal-title"></h2>
+          <p id="modal-description"></p>
+          <p class="recommendation-price" id="modal-price"></p>
+          <a class="button small" href="#booking" id="modal-booking-link"
+            >整理預約需求 <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
